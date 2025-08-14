@@ -1,0 +1,2421 @@
+<!DOCTYPE html>
+<html lang="" xml:lang="">
+  <head>
+    <title>Módulo 1</title>
+    <meta charset="utf-8" />
+    <meta name="author" content="Sebastián Massa Slimming" />
+    <meta name="date" content="2025-08-14" />
+    <script src="libs/header-attrs-2.27/header-attrs.js"></script>
+    <link href="libs/remark-css-0.0.1/default.css" rel="stylesheet" />
+    <link href="libs/remark-css-0.0.1/default-fonts.css" rel="stylesheet" />
+  </head>
+  <body>
+    <textarea id="source">
+
+
+class: left, middle, bg_karl1, h1
+
+&lt;img src= "images/logo_udp.png" width = "280" height = "100"&gt; 
+# Módulo 1
+## Rol de métodos cuantitativos
+
+### Profesor: Sebastián Massa Slimming
+### Ayudante: Benjamín Toro Delso
+### 14 de agosto 2025
+
+
+&lt;style type="text/css"&gt;
+.bg_karl1 {
+  position: relative;
+  z-index: 1;
+}
+
+.bg_karl1::before {    
+      content: "";
+      background-image: url('https://media3.giphy.com/media/aQCCNezRpb9Hq/giphy.gif');
+      background-size: cover;
+      position: absolute;
+      top: 0px;
+      right: 0px;
+      bottom: 0px;
+      left: 0px;
+      opacity: 1;
+      z-index: -1;
+}
+
+.h1 {
+  color: white;
+  text-shadow: 2px 2px 4px #000000;
+}
+
+&lt;/style&gt;
+
+---
+
+class: center, middle, backgroundblack2, h3
+# Algunas consideraciones generales
+
+&lt;style type="text/css"&gt;
+
+.backgroundblack2 {
+background-color: #CD5C5C;
+}
+
+.h3 {
+  color: white;
+  text-shadow: 2px 2px 4px #000000;
+}
+
+&lt;/style&gt;
+
+
+---
+class: center, middle, bg_karl3, h3
+# ¡Recuerde que [**no existen preguntas tontas**]()!
+
+&lt;style type="text/css"&gt;
+.bg_karl3 {
+  position: relative;
+  z-index: 1;
+}
+
+.bg_karl3::before {    
+      content: "";
+      background-image: url('https://hips.hearstapps.com/hmg-prod.s3.amazonaws.com/images/homer-meme-1547553537.gif?crop=1.00xw:0.680xh;0,0.106xh&amp;resize=300:*');
+      background-size: cover;
+      position: absolute;
+      top: 0px;
+      right: 0px;
+      bottom: 0px;
+      left: 0px;
+      opacity: 1;
+      z-index: -1;
+}
+
+.h3 {
+  color: white;
+  text-shadow: 2px 2px 4px #000000;
+}
+
+&lt;/style&gt;
+
+
+---
+class: center, middle, bg_karl4, h4
+# Todas las personas inscritas escribirán [**líneas de código**]().
+
+&lt;style type="text/css"&gt;
+.bg_karl4 {
+  position: relative;
+  z-index: 1;
+}
+
+.bg_karl4::before {    
+      content: "";
+      background-image: url('https://media.giphy.com/media/1hxj7XdG85nUY/giphy.gif');
+      background-size: cover;
+      position: absolute;
+      top: 0px;
+      right: 0px;
+      bottom: 0px;
+      left: 0px;
+      opacity: 1;
+      z-index: -1;
+}
+
+.h4 {
+  color: white;
+  text-shadow: 2px 2px 4px #000000;
+}
+
+&lt;/style&gt;
+
+---
+
+class: center, middle, bg_karl5, h5
+# Si no corre su código, [**preste atención a la lógica**]().
+
+
+&lt;style type="text/css"&gt;
+.bg_karl5 {
+  position: relative;
+  z-index: 1;
+}
+
+.bg_karl5::before {    
+      content: "";
+      background-image: url('https://static.wixstatic.com/media/6a4894_2594b42e178642ffa2a2cb1a8061016d~mv2.gif');
+      background-size: cover;
+      position: absolute;
+      top: 0px;
+      right: 0px;
+      bottom: 0px;
+      left: 0px;
+      opacity: 1;
+      z-index: -1;
+}
+
+.h5 {
+  color: white;
+  text-shadow: 2px 2px 4px #000000;
+}
+
+&lt;/style&gt;
+
+---
+class: center, top, bg_karl34, h4
+# Si tienes dudas específicas sobre algo que desea resolver, puede dejar su consulta [**al correo electrónico**]().
+
+&lt;style type="text/css"&gt;
+.bg_karl34 {
+  position: relative;
+  z-index: 1;
+}
+
+.bg_karl34::before {    
+      content: "";
+      background-image: url('https://i.pinimg.com/originals/f2/b2/2c/f2b22cf0f260a007a4c1edcce26934d9.gif');
+      background-size: cover;
+      position: absolute;
+      top: 0px;
+      right: 0px;
+      bottom: 0px;
+      left: 0px;
+      opacity: 0.9;
+      z-index: -1;
+}
+
+.h34 {
+  color: white;
+  text-shadow: 2px 2px 4px #000000;
+}
+
+
+&lt;/style&gt;
+
+---
+
+class: right, middle, inverse
+# Comencemos
+
+&lt;style type="text/css"&gt;
+.inverse {
+  background-color: #000000;
+  color: #d6d6d6;
+  text-shadow: 0 0 20px #333;
+}
+&lt;/style&gt;
+
+---
+
+## Teoría y práctica de la investigación social
+
+
+``` r
+ifelse(teoria &amp; R | Python, "Programar con teoría", "Aprender a programar")
+```
+
+
+
+``` r
+print("Programar con teoría")
+```
+
+```
+## [1] "Programar con teoría"
+```
+
+![](Images/bourdieu.gif) 
+![](Images/funcion2.gif) 
+---
+
+class: center, middle, backgroundblack8, h8
+# Diariamente las cifras, los datos, los gráficos … ¡nos invaden!
+
+&lt;style type="text/css"&gt;
+
+.backgroundblack8 {
+background-color: #483D8B;
+}
+
+.h8 {
+  color: white;
+  text-shadow: 2px 2px 4px #000000;
+}
+
+&lt;/style&gt;
+
+---
+class: center, middle, bg_karl60, h49
+
+&lt;style type="text/css"&gt;
+
+.bg_karl60 {
+  position: relative;
+  z-index: 1;
+}
+
+.bg_karl60::before {    
+      content: "";
+      background-image: url("https://www.df.cl/noticias/site/artic/20220228/imag/foto_0000000320220228082459.gif");
+      background-size: cover;
+      position: absolute;
+      top: 0px;
+      right: 0px;
+      bottom: 0px;
+      left: 0px;
+      opacity: 1;
+      z-index: -1;
+}
+
+.h49 {
+  color: white;
+  text-shadow: 2px 2px 4px #000000;
+}
+
+&lt;/style&gt;
+
+---
+
+class: center, middle, bg_karl61, h49
+
+&lt;style type="text/css"&gt;
+
+.bg_karl61 {
+  position: relative;
+  z-index: 1;
+}
+
+.bg_karl61::before {    
+      content: "";
+      background-image: url("https://mundinews.com/wp-content/uploads/2021/12/alberto_ignacio_ardila_olivares_piloto_de_avion_de_guerra_que_avance_covid_19_positividad_nacional_desciende_a_2_2C47_25_y_en_la_rm_se_mantiene_en_1_25.gif");
+      background-size: cover;
+      position: absolute;
+      top: 0px;
+      right: 0px;
+      bottom: 0px;
+      left: 0px;
+      opacity: 1;
+      z-index: -1;
+}
+
+.h49 {
+  color: white;
+  text-shadow: 2px 2px 4px #000000;
+}
+
+&lt;/style&gt;
+
+---
+
+class: center, middle, bg_karl62, h49
+
+&lt;style type="text/css"&gt;
+
+.bg_karl62 {
+  position: relative;
+  z-index: 1;
+}
+
+.bg_karl62::before {    
+      content: "";
+      background-image: url("https://media.sproutsocial.com/uploads/2019/08/Internet-Live-Stats.gif");
+      background-size: cover;
+      position: absolute;
+      top: 0px;
+      right: 0px;
+      bottom: 0px;
+      left: 0px;
+      opacity: 1;
+      z-index: -1;
+}
+
+.h49 {
+  color: white;
+  text-shadow: 2px 2px 4px #000000;
+}
+
+&lt;/style&gt;
+
+---
+
+class: center, middle, bg_karl63, h49
+
+&lt;style type="text/css"&gt;
+
+.bg_karl63 {
+  position: relative;
+  z-index: 1;
+}
+
+.bg_karl63::before {    
+      content: "";
+      background-image: url("https://3.bp.blogspot.com/-voc74Tzs4XU/U4OS8NOYTXI/AAAAAAAAegs/9v6MyBrJbPc/s1600/interactive-gif-internet-in-real-time-what-happens-every-second-on-web-infographic.gif");
+      background-size: cover;
+      position: absolute;
+      top: 0px;
+      right: 0px;
+      bottom: 0px;
+      left: 0px;
+      opacity: 1;
+      z-index: -1;
+}
+
+.h49 {
+  color: white;
+  text-shadow: 2px 2px 4px #000000;
+}
+
+&lt;/style&gt;
+
+---
+class: center, middle, backgroundblack3, h4
+# Errores usuales en medios de comunicación
+
+&lt;style type="text/css"&gt;
+
+.backgroundblack3 {
+background-color: #008B8B;
+}
+
+.h4 {
+  color: white;
+  text-shadow: 2px 2px 4px #000000;
+}
+
+&lt;/style&gt;
+
+---
+.pull-left[
+&lt;img src = "images/1.png" height = 380&gt;
+]
+
+.pull-right[
+&lt;img src = "images/mega.png"&gt;
+
+&lt;img src = "images/covid.png"&gt;
+]
+
+&lt;img src = "images/pensiones.png"&gt;
+
+
+&lt;!-- Error grave. No puedo disminuir el porcentaje. Si un país tiene 100 fallecidos, el otro tiene 32 veces que ese valor. No entiendo como algo que vale 100, por ejemplo, puede el otro haber bajado 30 veces más el 100. --&gt;
+
+&lt;!-- Mujeres ahorrado 3 veces menos. Si un hombre tiene 100 pesos ahorrado, las mujeres.  --&gt;
+
+---
+
+class: center, middle, backgroundblack3, h4
+# Epistemología de la investigación social
+
+&lt;style type="text/css"&gt;
+
+.backgroundblack3 {
+background-color: #008B8B;
+}
+
+.h4 {
+  color: white;
+  text-shadow: 2px 2px 4px #000000;
+}
+
+&lt;/style&gt;
+
+---
+# Filosofía de la ciencia
+
+- Necesidad de reflexionar sobre la [**esencia del conocimiento como premisa preliminar**]() antes de abordar cualquier investigación (Della Porta &amp; Keating, 2013).
+
+- ¿Cómo comenzó a conocer la ciencia al principio de la ciencia [**cuando no había conocimiento científico**]()? 
+
+&lt;!-- La experimentación adquiere respaldo en la hegemonía que el empirismo alcanza en el discurso ilustrado y en la sofisticación de las técnicas tras los procesos de modernización. --&gt;
+
+- ¿Método científico detallado, universal y manualizable? (Beltrán, 1985). ¿Las ciencias sociales son un [**conocimiento nomotécnico**]()?
+
+- Las ciencias sociales pueden ser [**entendidas como una institución**]() (Cottet, 2006). Cumple una función histórica: producir conocimiento para legitimar el orden social moderno.
+
+- Objeto de conocimiento de las ciencias sociales como un continuum entre el [**máximo positivismo**]() y [**humanismo extremo**]().
+
+- [**Pluralismo cognitivo**]() y metodológico (Beltrán, 1985).
+
+
+&lt;!-- - Uso método histórico: negar el ahistoricismo. al propugnar el método histórico en sociología no me refiero a hacer sociología del pasado, sino a hacer historia de la sociedad presente: y ello en la medida necesaria para poner de manifiesto su génesis. --&gt;
+
+&lt;!-- - reconocer que la Sociología trabaja con un objeto de conocimiento, la realidad social, que es esencialmente histórico --&gt;
+
+&lt;!-- - objeto en el que está incluido, lo quiera o no, el propio estudioso, con todo lo que ello implica; y de un objeto, podríamos decir, subjetivo, en el sentido de que posee subjetividad y reflexividad propias, volición y libertad, por más que estas cualidades de los individuos sean relativas al conjunto social del que forman parte. --&gt;
+
+&lt;!-- - Método comparado. John Stuart Mill y Durkheim --&gt;
+
+&lt;!-- - Método crítico-racional.  --&gt;
+
+&lt;!-- - cs.sociales. En la medida en que no rechazan la discusión sobre fines y en que se manejan conscientemente con juicios de valor, son también metaempíricas sin dejar por eso de ser racionales --&gt;
+
+&lt;!-- - Etnocentrismo. explicar y comprender fenómenos ajenos con categorías propias, desvirtuando con ello el empeño de obtener conocimiento que pueda ser llamado tal. --&gt;
+
+&lt;!-- ### por una parte, un cierto humanismo delirante ha rechazado con frecuencia cualquier intento de considerar cuantitativamente fenómenos humanos o sociales, apelando a una pretendida dignidad de la criatura humana que la constituiría en inconmensurable; de otro lado, una actitud compulsiva de constituir a las ciencias sociales como miembros de pleno derecho de la familia científica físico-natural ha llevado a despreciar toda consideración de fenómenos que no sea rigurosamente cuantitativa y formalizable matemática- mente (Beltrán, 1985) --&gt;
+
+---
+class: center, middle, backgroundblack1, h29
+# ¿Métodos, enfoques, perspectivas, metodologías?
+
+&lt;style type="text/css"&gt;
+
+.backgroundblack1 {
+background-color: steelblue;
+}
+
+.h29 {
+  color: white;
+  text-shadow: 2px 2px 4px #000000;
+}
+
+&lt;/style&gt;
+
+&lt;!-- # Los enfoques se comparan por su base ontológica, base epistemológica y base metodológica (Della Porta &amp; Keating, 2013). --&gt;
+
+---
+
+class: center, middle, backgroundblack50, h29
+# ¿De qué hablamos cuando mencionamos lo cuantitativo?
+
+&lt;style type="text/css"&gt;
+
+.backgroundblack50 {
+background-color: salmon;
+}
+
+.h29 {
+  color: white;
+  text-shadow: 2px 2px 4px #000000;
+}
+
+&lt;/style&gt;
+
+---
+
+# Primeros acercamientos
+
+- Se ha definido la metodología cuantitativa como un paradigma (Kuhn, 1962). No obstante, este enfoque no solo se reduce a técnicas de análisis o producción de información, sino que también [**posee una perspectiva epistemológica de realidad social**]().
+
+&lt;!-- - Base epistemológica el positivismo o funcionalismo (relaciones causales, búsqueda de objetividad, generalización y perspectiva estática de la realidad social). --&gt;
+
+- [**Sobreinterpretación ideológica**]() de la técnica (Asún, 2013).
+
+- El solo hecho de preguntar modifica la [**realidad del sujeto**]().
+
+- Realidad interna y externa (Grinnell, 1997) y (Creswell 2013a). [**El mundo “social” es intrínsecamente cognoscible**]().
+
+- Pero si no es un paradigma, [**¿qué es y qué propiedades la delimitan?**]()
+
+&lt;!-- basta con afirmar el método cualit tivo junto al cuantitativo, dejando que sea el objeto de conocimiento el que lo justifique y reclame en función de sus propias necesidades, perfectamente diferenciadas. Esta determinación por el objeto, esto es, por el aspecto o com- ponente del objeto de que se quiera dar razón, implica que uno y otro mé- todo han de calificarse de empíricos, aunque en uno, el cualitativo, se trate de «establecer identidades y diferencias» y el lenguaje sea elemento constitu- tivo del objeto, mientras que en el otro, el cuantitativo, se «cuenten unida- --&gt;
+&lt;!-- des» y no se haga cuestión del lenguaje; pero en ambos casos es necesaria la observación del objeto como «proceso de producción de datos» --&gt;
+
+&lt;!-- «lo que la gente me dijo me ayudó a explicar lo que había sucedido, y lo que yo observé me ayudó a explicar lo que la gente me dijo» --&gt;
+
+---
+# ¿Qué se requiere en la práctica?
+
+- Debemos disponer de una [**teoría de medición**]() (teoría y procedimientos estandarizados de reglas).
+
+- Trabajar con números implica disponer de [**producción de información que produzcan datos**]().
+
+- Uso de la [**estadística**]().
+
+- Herramientas teóricas - conceptuales. Los sujetos poseen una serie de [**propiedades en distinto grado, magnitud y forma**]().
+
+---
+
+# ¿Pero entonces... qué es la metodología cuantitativa?
+
+- En la aproximación cualitativa hay una variedad de concepciones o marcos de interpretación, que guardan un común denominador: [**todo individuo, grupo o sistema social tiene una manera única de ver el mundo**]() y entender situaciones y eventos, la cual se construye por el inconsciente, lo transmitido por otros y por la experiencia, y mediante la investigación, debemos tratar de comprenderla en su contexto.
+
+- En la aproximación cuantitativa [**los fenómenos y las relaciones entre los fenómenos se expresan de forma matemática**]() y las pruebas de hipótesis se presentan en términos de probabilidad frente a las leyes del azar (Beltrán, 1985). Se enfoca en medir variables usando sistema numérico y reporta posibles asociaciones y relaciones entre dichas variables.
+
+---
+
+# ¿Por qué medimos en Ciencias Sociales?
+
+- **Simplicidad**
+- **Orden**
+- **Distancia**
+
+Por eso abstraemos la complejidad real del sujeto en una de sus múltiples propiedades, [**delimitando conceptual e instrumentalmente**]() (por ejemplo, un sujeto con opiniones sobre moral y costumbres).
+
+Cuando definimos un concepto de una determinada manera, estamos tomando [**opciones que cambian la naturaleza de la variable**]() medida.
+
+---
+
+# Pero...¿cómo medimos?
+
+- Campbell (1920) y la [**teoría clásica de la medición**](). Los números representan la magnitud en que los objetos poseen determinadas propiedades. Variables discretas (cantidad) y variables continuas (magnitud).
+
+- Stevens (1946) y la [**teoría representacional**]() de la medición. Aquí nos interesa los niveles de medición de la variable.
+
+- Nuestra medición [**siempre es indirecta**](). 
+
+- [**Constructos latentes**]().
+
+---
+class: center, middle, backgroundblack1, h29
+# Utilidad del enfoque cuantitativo
+
+&lt;style type="text/css"&gt;
+
+.backgroundblack1 {
+background-color: steelblue;
+}
+
+.h29 {
+  color: white;
+  text-shadow: 2px 2px 4px #000000;
+}
+
+&lt;/style&gt;
+
+&lt;!-- # Potencialidades y limitaciones --&gt;
+
+&lt;!-- Capaz de produdir información útil para la toma de decisiones. --&gt;
+
+&lt;!-- Medimos sin tener unidades de medida y en forma indirecta. --&gt;
+
+&lt;!-- Pérdida de complejidad de las propiedades. --&gt;
+
+---
+
+# Conclusiones 
+
+- [**Ventajas comparativas**]() para realizar determinados tipos de investigación.
+
+- Las ciencias sociales, pueden y deben utilizar el método cuantitativo [**solo para aquellos aspectos de su objeto que lo exijan o permitan**]().
+
+- Es el [**objeto el que ha de determinar el método adecuado para su estudio**](), y no espúreas consideraciones éticas desprovistas de base racional o cientifismos obsesionados con el prestigio de las ciencias de la naturaleza.
+
+- Las ciencias sociales no son una ciencia empírica en el sentido de que sea sólo empírica, y no lo es porque no puede acomodarse al modelo de las ciencias físico-naturales, ya que [**su objeto se lo impide**]().
+
+- La diferenciación entre propiedades cuantitativas y cualitativas es, pues, [**provisional e inexacta**]() (Mayntz, Holm y Hübner, 1975: 19)
+
+
+---
+
+class: left, middle, backgroundblack40, h2
+# En la práctica, ¿cómo trabajamos con datos?
+
+&lt;style type="text/css"&gt;
+
+.backgroundblack40 {
+background-color: #FFF;
+}
+
+.h2 {
+  color: black;
+  text-shadow: 2px 2px 4px white;
+}
+
+&lt;/style&gt;
+
+- ¿Existe algún [**tipo de estructura**]() en los datos?
+- ¿Hay [**sesgo**]() en los datos seleccionados?
+- ¿Hay [**errores**]() de codificación?
+- ¿Cómo sintetizar y [**presentar**]() la información?
+- ¿Habrán [**datos atípicos**]() y qué hacer con ellos?
+- ¿Hay datos [**faltantes**]()?
+- ¿Tiene algún [**patrón**]()?
+
+---
+
+class: right, middle, inverse
+# Primeros pasos
+
+&lt;style type="text/css"&gt;
+.inverse {
+  background-color: #000000;
+  color: #d6d6d6;
+  text-shadow: 0 0 20px #333;
+}
+&lt;/style&gt;
+
+---
+
+# ¿Qué es R?
+
+.pull-left[
+&lt;img src = "Images/logo_R.png"&gt;
+]
+
+.pull-right[El software R es un [**ambiente y lenguaje de programación libr**e ]()con un enfoque estadístico para el desarrollo de herramientas, métodos, cálculos y gráficos.
+
+Utiliza un [**lenguaje específico**](), anidado principalmente en las palabras comunes de [**técnicas estadísticas**]() en inglés.
+
+En R, un análisis estadístico se realiza en una serie de pasos, con resultados intermedios que se van almacenando para ser observados o analizados posteriormente. ]
+
+---
+# ¿Por qué R?
+
+&lt;img src = "Images/Softwares.png" height = "280"&gt;
+
++ Almacenamiento y manipulación de [**datos**]() (open source).
++ Operadores para cálculo de [**variables indexadas**]() (objetos).
++ Colección de herramientas para [**análisis de datos**]()(packages).
++ [**Visualización**]() de datos.
++ [**Interacción**]() con otros softwares estadísticos.
++ [**Automatización**]() de líneas de código.
+
+---
+
+class: center, middle
+
+## Problema en la tabulación de encuestas
+
+Variables mal etiquetadas en **tabulación de encuesta**. [**Microsoft Excel**]()
+
+&lt;center&gt;
+![](Images/etiqueta.gif)
+
+---
+
+# Aplicaciones 
+
+.pull-left[
+Realización de **Text mining**. [Package R tidytext](https://cran.r-project.org/web/packages/tidytext/index.html)
+
+
+![](Images/luther_king.jpeg)
+]
+
+--
+.pull-right[
+
+### Output final
+
+
+``` r
+library(tidyverse)
+
+Discurso_frecuencias %&gt;% 
+  top_n(20) %&gt;% 
+  ggplot() + 
+  aes(y = reorder(palabra, n), 
+      x = n) + 
+  geom_col(fill = "#F67280") +
+  hrbrthemes::theme_ipsum() +
+  labs(title = "",
+       subtitle = "",
+       x = "Frecuencia",
+       y = "Palabras") +
+  annotation_custom(l)
+```
+
+]
+
+---
+
+# Aplicaciones
+
+.pull-left[
+ Realización de **Wordcloud**. [Package R wordcloud](https://www.rdocumentation.org/packages/wordcloud/versions/2.6/topics/wordcloud)
+
+![](Images/wordcloud.png)
+]
+
+--
+
+.pull-right[
+
+### Output final
+
+
+``` r
+library(tidyverse)
+library(wordcloud)
+
+wordcloud(words = texto, 
+          random.order= FALSE, 
+          colors= 
+          brewer.pal(8,"Dark2"), 
+          rot.per = 0.70, 
+          min.freq = 1,
+          max.words=400, 
+          scale=c(4,0.5))
+```
+
+]
+
+---
+# Aplicaciones de [text mining]()
+
+![](Images/boric.png)
+]
+
+---
+# Aplicaciones de [text mining]()
+
+![](Images/kast2.png)
+---
+
+.pull-left[
+
+|               | cor_kast$ilegales|
+|:--------------|-----------------:|
+|inmigrantes    |              0.62|
+|antofagasta;   |              0.55|
+|iquique        |              0.55|
+|acelere        |              0.52|
+|arica,         |              0.52|
+|desplazamiento |              0.52|
+|fronterizas    |              0.52|
+|habilitados;   |              0.52|
+|sur.           |              0.52|
+|traslado       |              0.45|
+|fronterizos    |              0.38|
+|migrantes      |              0.36|
+|ilegalmente    |              0.36|
+|proceder       |              0.36|
+|ponerle        |              0.30|
+|concreto       |              0.30|
+]
+
+.pull-right[
+&lt;img src = "https://i2.wp.com/partidorepublicanodechile.cl/wp-content/uploads/2020/03/KAST-SOLO-HOME.png?fit=550%2C700&amp;ssl=1"&gt;
+
+]
+---
+# Análisis de sentimiento
+
+&lt;img src="https://miro.medium.com/max/1400/1*9ILTShCos4r8FxJslM_IYQ.gif" width="800" height="550" /&gt;
+
+
+---
+
+# Investigación de mercados
+&lt;img src="https://miro.medium.com/max/1000/1*-Ox371N1-L4oyJBRhi1uZw.gif" width="800" height="580" /&gt;
+
+---
+
+# Aplicaciones web con [Shiny]()
+
+&lt;img src = "https://miro.medium.com/max/2625/1*nQBrYWc2M6oXCkAlIATGMA.gif"&gt;
+
+---
+
+![](Images/shiny.png)
+
+---
+
+# Differential Privacy
+
+&lt;iframe src="transbank.html" style="border: 0; width: 100%; height: 100%""&gt;&lt;/iframe&gt;
+
+
+---
+
+
+# Técnicas de [web scrapping]()
+
+&lt;img src = "https://programminghistorian.org/images/introduccion-al-web-scraping-usando-r/introduccion-al-web-scraping-usando-r-05.png" height = "480" width = "900" &gt;
+
+---
+# Ley de lobby [web scrapping]()
+
+&lt;iframe src="lobby_1.html" style="border: 0; width: 100%; height: 80%""&gt;&lt;/iframe&gt;
+
+---
+# Ley de lobby [web scrapping]()
+&lt;iframe src="lobby2.html" style="border: 0; width: 100%; height: 90%""&gt;&lt;/iframe&gt;
+
+---
+
+# Aplicaciones
+
+.pull-left[
+ Realización de **Análisis de Correspondencia**. [Package R factoextra](https://www.google.com/search?client=safari&amp;rls=en&amp;q=factoextra&amp;ie=UTF-8&amp;oe=UTF-8)
+
+![](Images/AC.png)
+]
+
+--
+
+.pull-right[
+
+### Output final
+
+
+``` r
+library(factoextra)
+
+data &lt;- as.matrix(data)
+data &lt;- as.table(as.matrix(data))
+data &lt;- CA(data, graph=FALSE) 
+fviz_ca_biplot(data, 
+               title= "", 
+               repel=TRUE) +
+  hrbrthemes::theme_ipsum() 
+```
+
+]
+
+---
+
+
+# Aplicaciones
+.pull-left[
+Realización de **Gráfico animado**. [Package R gganimate](https://cran.r-project.org/web/packages/gganimate/gganimate.pdf)
+
+![](Images/animacion.gif)
+]
+
+.pull-right[
+
+``` r
+ggplot(p, aes(x = x, y = Posicion, fill = Candidato, color = Candidato)) +
+  geom_col() +
+  geom_image(aes(x = x, image = imagen), y = 0,  
+             size = 0.25, hjust = 1,
+             inherit.aes = FALSE) +
+  geom_text(aes(y = 0, label = Candidato), size = 5, color="black", hjust = -0.05) +
+  geom_text(aes(label = Value_lbl), hjust = 0) +
+  coord_flip(clip = "off", expand = FALSE) +
+  scale_y_continuous(labels = scales::comma) +
+  scale_x_reverse() +
+  guides(color = FALSE, fill = FALSE) +
+  labs(title = "Mes: {closest_state}", x = "", y = "Tendencia en Twitter") +
+  theme_classic() +
+  theme(plot.title = element_text(hjust = 0, size = 26),
+        axis.ticks.y = element_blank(),
+        axis.text.y  = element_blank(),
+        plot.margin = margin(1, 1, 1, 4, "cm")) +
+  transition_states(Mes, transition_length = 4, state_length = 1) +
+  ease_aes('cubic-in-out') 
+```
+] 
+---
+
+# Aplicaciones
+
+Presentación output para **asignación de escaños por D'Hont**. [Package R DT](https://cran.r-project.org/web/packages/data.table/data.table.pdf)
+
+&lt;img src = "https://www.eljaya.com/wp-content/uploads/2020/07/46A9BE39-2F97-466E-8DD2-49FD8ABADD0E.jpeg"&gt;
+
+
+---
+
+# Línea de código previa
+
+
+``` r
+Simulacion_electoral &lt;- function (votos, listas, n_escanos) {
+  divisor.mat &lt;- sum(votos)/sapply(votos, "/", seq(1, n_escanos, 1))
+  colnames(divisor.mat) &lt;- listas
+  m.mat &lt;- tidyr::gather(as.data.frame(divisor.mat), key = "nombre", 
+                         value = "valor", everything())
+  m.mat &lt;- m.mat[rank(m.mat$valor, ties.method = "random") &lt;= 
+                 n_escanos,]
+  rle.escanos &lt;- rle(as.character(m.mat$nombre))
+  if (sum(rle.escanos$length) != n_escanos) 
+    stop(paste("Número de asientos distribuidos no es igual a", 
+               n_escanos)) 
+  rle.escanos$length
+      }
+
+Simulacion_electoral(votos = c(340000, 280000,160000), 
+                     listas = c("Lista A", "Lista B", "Lista C"),
+                     n_escanos = 7)
+```
+
+```
+## [1] 3 3 1
+```
+
+---
+# Aplicaciones
+
+Sistema de análisis de red como herramienta analítica para la teoría social.
+
+&lt;img src = "https://www.ciperchile.cl/wp-content/uploads/Imagen5-2.png"&gt;
+
+---
+
+# Breve ejemplo de Sociología del Consumo
+
+&lt;iframe src="highchart.html" style="border: 0; width: 100%; height: 80%""&gt;&lt;/iframe&gt;
+
+---
+
+class: center, middle, bg_karl37, h37
+# ¿Aprendamos nuestros primeros pasos programando?
+
+&lt;style type="text/css"&gt;
+.bg_karl37 {
+  position: relative;
+  z-index: 1;
+}
+
+.bg_karl37::before {    
+      content: "";
+      background-image: url('https://techcrunch.com/wp-content/uploads/2020/06/bluekai-tc-hero.gif?w=730&amp;crop=1');
+      background-size: cover;
+      position: absolute;
+      top: 0px;
+      right: 0px;
+      bottom: 0px;
+      left: 0px;
+      opacity: 1;
+      z-index: -1;
+}
+
+.h37 {
+  color: white;
+  text-shadow: 2px 2px 4px #000000;
+}
+
+&lt;/style&gt;
+
+---
+
+# R y R Studio
+
+.pull-left[
+## Lenguaje R
+
+Es un lenguaje de [**software libre**]() y entorno para computación estadística. En este entorno se implementan[ **técnicas estadísticas**]() y se extiende muy fácilmente a través de paquetes.
+
+&lt;img src = "Images/logo_r.png", width = "240", height = "200"&gt;
+]
+
+.pull-right[
+## R Studio
+
+Es un [**entorno de desarrollo integrado**]() (IDE) para R. Incluye varios elementos que facilitan las tareas durante el flujo de trabajo.
+
+&lt;img src = "Images/logo_r_2.png" width = "270", height = "200"&gt;
+]
+
+---
+
+# Flujo de trabajo en R Studio
+
+&lt;img src = "Images/Interfaz.png"&gt;
+
+---
+
+# Script (archivo.R)
+
+Un script es un [**espacio en donde escribimos el código**]() que queremos conservar.
+Para crear un nuevo script:
+
+• File &gt; New File &gt; R Script
+• Crtl/Cmd + Shift + N
+
+## Ejecutar código
+
+&lt;img src = "Images/script_1.png" width = "680", height = "190"&gt;
+
+---
+
+# Operaciones aritméticas y estadísticas
+
+`$$\bar{X}=\frac{1}{n}\sum_{i=1}^nX_i$$`
+`$$\rho = \frac{\text{cov}(X,Y)}{\sigma_x \sigma_y}$$`
+`$$r = \frac{{}\sum_{i=1}^{n} (x_i - \overline{x})(y_i - \overline{y})}
+{\sqrt{\sum_{i=1}^{n} (x_i - \overline{x})^2(y_i - \overline{y})^2}}$$`
+`$$\sigma = \sqrt{\frac{1}{N} \sum_{i=1}^N (x_i - \mu)^2}$$`
+`$$\begin{equation}
+\hat{Y}_i = \hat{\beta}_0 + \hat{\beta}_1 X_i + \hat{\epsilon}_i
+\end{equation}$$`
+
+---
+
+# Cálculos en R
+
+Algunas operaciones que podemos realizar son las siguientes:
+
+.pull-left[
+&lt;img src= "Images/Calculadora.png" width = "320" height = "390"&gt; 
+]
+
+
+``` r
+5+5
+```
+
+```
+## [1] 10
+```
+
+``` r
+6-3
+```
+
+```
+## [1] 3
+```
+
+``` r
+5*5
+```
+
+```
+## [1] 25
+```
+
+``` r
+25/5
+```
+
+```
+## [1] 5
+```
+
+---
+
+## R como calculadora aritmética
+
+En R se pueden realizar todas las operaciones aritméticas. Por ejemplo, copie el siguiente ejemplo y ejecute:
+
+
+``` r
+sqrt(2^4 + exp(3)/55 - log(5*8-2))
+12*(7+2)+(45-32)+8
+30-(-2)*(-10)+(-5)*(-2)
+```
+
+## R como calculadora lógica
+
+
+``` r
+c(38 &gt;= 15, 3 &lt; 5 &amp; 6, 3 == 5)
+25 &gt;= 10
+p = 20; y = 5; p &lt;= y
+```
+
+---
+
+class: middle, center, bg_karl10, h10
+
+## Actividad 1
+## Operaciones aritméticas
+
+&lt;style type="text/css"&gt;
+.bg_karl10 {
+  position: relative;
+  z-index: 1;
+}
+
+.bg_karl10::before {    
+      content: "";
+      background-image: url("https://maiteignacia.files.wordpress.com/2016/12/mi-pobre-angelito-crecio-3.gif");
+      background-size: cover;
+      position: absolute;
+      top: 0px;
+      right: 0px;
+      bottom: 0px;
+      left: 0px;
+      opacity: 0.6;
+      z-index: -1;
+}
+
+.h10 {
+  color: white;
+  text-shadow: 2px 2px 4px #000000;
+}
+
+&lt;/style&gt;
+
+---
+
+# Actividad 1
+
+Ejecutar las siguientes líneas de código para el [cálculo aritmético]().
+
+`$$520 + 202 * log(25)$$`
+
+`$$2 + 4 * exp(3)$$`
+
+`$$\quad 2^2*\sqrt{2}$$`
+
+`$$5+(5*10 + 2*3)^2$$`
+
+ `$$log(5)+\pi/sqrt(5)$$`
+ 
+`$$5^2+20^3+100^2+20^4$$`
+
+---
+
+
+# Funciones
+
+1) Una función en R tiene la estructura de &lt;br&gt;
+[**`nombre_funcion(&lt;lista de argumentos&gt;)`**]().
+
+2) Para asignar el valor de un argumento existen dos opciones.
++ [**`funcion(arg1 = v_arg1, arg2 = v_arg2)`**]()
++ [**`funcion(v_arg1, v_arg_2)`**]()
+
+**Importante**: En el segundo caso es necesario asignar los valores en el
+orden preestablecido por la función.
+
+3) Para averiguar dicho orden, así como el funcionamiento de una
+función, se debe hacer [**`?nombre_funcion()`**]().
+
+
+``` r
+sample(x, size, replace = FALSE, prob = NULL)
+?sample
+```
+
+---
+# Script (archivo.R)
+
+.pull-left[
+### Diagnóstico
+&lt;img src = "Images/diagnóstico.png" width = "380", height = "190"&gt;
+]
+
+.pull-right[
+### Autocomplete
+&lt;img src = "Images/autocompletado.png" width = "400", height = "160"&gt;
+]
+
+En caso de desconocer una función, puede recurrir al argumento [help()](https://www.r-project.org/help.html).
+
+Para [**seccionar las líneas de código**](), puede utilizar los comandos Cmd + Shift + R (Mac) o Ctrl + Shift + R (Windows).
+
+Para [**fijar comentarios**](), puede utilizar el comando *#* o Cmd + Shift + C (Mac) o Ctrl + Shift + C (Windows).
+
+---
+
+# Lenguaje orientado a objetos
+
+Un objeto es una [**colección de información indexada**](), bajo un nombre previamente definido diferenciando mayúsculas de minúsculas.
+
+Para asignar o crear un objeto, utilizaremos el operador de asignación:
+
+#### [Nombre &lt;- valor]()
+
+Cada asignación puede ir en una fila diferente, o bien seguido de “;”
+
+## Ejemplo 
+
+
+``` r
+num &lt;- 521
+sqrt(num)
+```
+
+```
+## [1] 22.82542
+```
+
+``` r
+resultado &lt;- sqrt(num)
+```
+
+---
+
+## Ejemplo de estandarización
+
+`$${\displaystyle  \mathbb{Z}={\frac {x_{i}-\sum_{i=1}^{n} {\frac {x_{i}\cdots + x_{i} }{n}}}{\begin{equation}\sqrt{\sum_{i=1}^n (x_i - \bar{x})^2}\end{equation}}}}$$`
+
+
+``` r
+ph &lt;- c(1.1,3.0,4.2,0.7,7.1,8,5.6,13.3,12.0)
+z &lt;- (ph - mean(ph)) / sd(ph) 
+round(z, 2) 
+```
+
+```
+## [1] -1.12 -0.70 -0.43 -1.21  0.22  0.42 -0.11  1.61  1.32
+```
+
+---
+class: middle, center, bg_karl40, h40
+
+## Actividad 2
+## Descubrir lógica orientada a objetos.
+
+&lt;style type="text/css"&gt;
+.bg_karl40 {
+  position: relative;
+  z-index: 1;
+}
+
+.bg_karl40::before {    
+      content: "";
+      background-image: url("https://miro.medium.com/max/1000/1*hyqJzpqML8_OsEir6KCahw.gif");
+      background-size: cover;
+      position: absolute;
+      top: 0px;
+      right: 0px;
+      bottom: 0px;
+      left: 0px;
+      opacity: 0.6;
+      z-index: -1;
+}
+
+.h40 {
+  color: white;
+  text-shadow: 2px 2px 4px #000000;
+}
+
+&lt;/style&gt;
+
+
+
+
+---
+# Actividad 2
+
+¿Cuál es el valor de [**a y b**]()?
+
+
+``` r
+a &lt;- 5
+b &lt;- a
+a &lt;- 4
+```
+
+Sea [**x = 30**](), [**y = 5**]() y [**z = a^2**](), ¿qué resultado obtenemos de x * y + z?
+
+
+``` r
+x &lt;- 30
+y &lt;- 5
+z &lt;- a^2
+```
+
+Almacenar en un objeto el resultado anterior llamado [**variable_1**]().
+
+
+``` r
+variable_1 &lt;- x
+```
+
+¿Qué resultado obtenemos al dividir [**`variable_1`**]() y [**`z`**]()?
+
+
+``` r
+variable_1/z
+```
+---
+
+Asignar el valor 20000 a la variable [**presupuesto_2020**]()
+
+
+``` r
+presupuesto_2020 &lt;- x
+```
+
+Ejecutar variable [**presupuesto_2021**]()
+
+
+``` r
+print(x)
+```
+
+Asignar el valor 30000 a la variable [**presupuesto_2021**]()
+
+
+``` r
+presupuesto_2021 &lt;- x
+```
+
+[**Ejecutar**]() la variable presupuesto_2021
+
+
+``` r
+print(x)
+```
+
+Crear nueva variable que sea la [**sumatoria de presupuesto_2020 y presupuesto_2021**]()
+
+
+``` r
+presupuesto_2020_2021 &lt;- x1 + x2
+```
+
+
+---
+
+# Operadores lógicos
+
+
+``` r
+5&gt;2 #Mayor que
+```
+
+```
+## [1] TRUE
+```
+
+``` r
+10 == 2 #Igualdad
+```
+
+```
+## [1] FALSE
+```
+
+``` r
+20 != 20 #Diferencia
+```
+
+```
+## [1] FALSE
+```
+
+``` r
+20 &amp; 30 #Intersección
+```
+
+```
+## [1] TRUE
+```
+
+``` r
+30 | 10 #Unión
+```
+
+```
+## [1] TRUE
+```
+
+---
+# Generación de secuencias y repeticiones
+
+
+``` r
+seq(-2, 5, by = 1.75)
+```
+
+```
+## [1] -2.00 -0.25  1.50  3.25  5.00
+```
+
+``` r
+rep(c(-1, 0, 1), times = 3)
+```
+
+```
+## [1] -1  0  1 -1  0  1 -1  0  1
+```
+
+``` r
+rep(c(-1, 0, 1), each = 3)
+```
+
+```
+## [1] -1 -1 -1  0  0  0  1  1  1
+```
+
+``` r
+n &lt;- 12 
+1:n
+```
+
+```
+##  [1]  1  2  3  4  5  6  7  8  9 10 11 12
+```
+---
+
+class: middle, center, bg_karl41, h41
+
+## Actividad 3
+## Realicemos las primeras secuencias y repeticiones.
+
+&lt;style type="text/css"&gt;
+.bg_karl41 {
+  position: relative;
+  z-index: 1;
+}
+
+.bg_karl41::before {    
+      content: "";
+      background-image: url("https://i0.wp.com/media.giphy.com/media/zXmbOaTpbY6mA/giphy.gif?resize=500%2C211&amp;ssl=1");
+      background-size: cover;
+      position: absolute;
+      top: 0px;
+      right: 0px;
+      bottom: 0px;
+      left: 0px;
+      opacity: 0.6;
+      z-index: -1;
+}
+
+.h41 {
+  color: white;
+  text-shadow: 2px 2px 4px #000000;
+}
+
+&lt;/style&gt;
+
+---
+# Actividad 3
+
+Construya las siguientes repeticiones usando la [**función rep**](), no lo haga ingresando número por número.
+
++ 1 2 3 4 1 2 3 4
++ 1 1 2 2 3 3 4 4
++ 1 1 2 3 3 4
++ 1 1 2 2 3 3
+
+Once [**valores igualmente espaciados**]() desde 0 hasta 1 usando la función [**seq()**]()
+
+Una [**secuencia de dos en dos**]() comenzando en 1 y finalizando en 200. 
+
+Una [**secuencia desde 1 con un salto de pi**]() y sin pasar del número 9.
+
+Crear un [**vector con los números de 1 a 17**]() y extraer los números que son mayores o iguales a 12.
+
+
+---
+class: middle center bg_karl2 h29
+
+## Objetos más usados en ciencia de datos
+
+&lt;style type="text/css"&gt;
+
+.bg_karl2 {
+  position: relative;
+  z-index: 1;
+}
+
+.bg_karl2::before {    
+      content: "";
+      background-image: url('https://cdn.dribbble.com/users/31818/screenshots/5054596/gif-dribb.gif');
+      background-size: cover;
+      position: absolute;
+      top: 0px;
+      right: 0px;
+      bottom: 0px;
+      left: 0px;
+      opacity: 0.9;
+      z-index: -1;
+}
+
+&lt;/style&gt;
+
+---
+# Escalar
+
+Se considera un escalar al valor que posee un [**valor fijo como constante**]().
+
+
+``` r
+x &lt;- 5
+p &lt;- 2
+```
+
+# Vectores
+
+Los vectores son un [**conjunto de escalares**](). Los creamos con elementos del mismo tipo a través de la [**función c()**](). En caso de mezclar caracteres con datos numéricos, el vector se considerará caracter.
+
+
+``` r
+vec &lt;- c(1,4,3.14,-2)
+print(vec)
+```
+
+```
+## [1]  1.00  4.00  3.14 -2.00
+```
+
+Para crear un vector se utiliza el comando `c(OBJETO 1, OBJETO2, ...)`
+
+---
+
+En términos matemáticos, es una [**matriz con una dimensión**](). En términos estadísticos, lo entenderemos como [**variable**]().
+
+##  Matemática en vectores
+
+
+``` r
+ c(0.5,2) + c(1,2,3,4)
+```
+
+```
+## [1] 1.5 4.0 3.5 6.0
+```
+
+``` r
+2 * c(1,-2,3) + 1
+```
+
+```
+## [1]  3 -3  7
+```
+
+``` r
+c(1,2,3)^2
+```
+
+```
+## [1] 1 4 9
+```
+
+``` r
+sum(c(3,2,6))
+```
+
+```
+## [1] 11
+```
+
+---
+# Funciones básicas
+
+&lt;img src = "Images/Funciones_basicas.png"&gt;
+
+---
+
+class: middle, center, bg_karl42, h42
+
+## Actividad 4
+## Evolución de pérdidas y ganancias en un retail.
+
+&lt;style type="text/css"&gt;
+.bg_karl42 {
+  position: relative;
+  z-index: 1;
+}
+
+.bg_karl42::before {    
+      content: "";
+      background-image: url("https://www.df.cl/noticias/site/artic/20220118/imag/foto_0000000720220118125332.gif");
+      background-size: cover;
+      position: absolute;
+      top: 0px;
+      right: 0px;
+      bottom: 0px;
+      left: 0px;
+      opacity: 0.8;
+      z-index: -1;
+}
+
+.h42 {
+  color: white;
+  text-shadow: 2px 2px 4px #000000;
+}
+
+&lt;/style&gt;
+
+---
+
+# Actividad 4
+
+Desea analizar la evolución semanal de ganancias y pérdidas de 2 departamentos de retail. A continuación se observan los indicadores.
+
+
+``` r
+departamento_1 &lt;- c(140, -50, 20, -120, 240)
+departamento_2 &lt;- c(-24, -50, 100, -350, 10)
+names(departamento_1) &lt;- c("Lun", "Mar", "Mie", "Jue", "Vie")
+```
+
+1. [**Comparar**]() los días de semana por departamento 1 y 2. 
+2. ¿Qué departamento obtuvo [**menos pérdidas**]()?.
+3. ¿Qué [**día hubo más ganancia y pérdida**]() por departamento?
+4. Calcular [**total ganancias**]() departamento 1 y departamento 2.
+
+---
+
+## Tipos de vectores
+
+
+``` r
+Numérico = c(-2, 143, 1/2, -3.14) 
+caracter = c("orange", "red", "yellow", "green") 
+factor = factor(c("orange", "red", "yellow"))
+lógico = c(FALSE, FALSE, TRUE, TRUE) 
+```
+
+## Coerción explícita
+
+
+``` r
+x &lt;- as.numeric(2,4,6,8,10)
+y &lt;- as.factor(c("ABC1", "C2", "C3", "D", "E"))
+z &lt;- as.logical(TRUE, TRUE, FALSE)
+t &lt;- as.Date("22-10-2020")
+q &lt;- as.character(c("Valparaíso", "Santiago", "Viña del Mar"))
+```
+
+---
+
+# Síntesis coerción explícita
+
+&lt;img src = "Images/coerción.png"&gt;
+
+---
+
+class: middle, center, bg_karl50, h50
+
+## Actividad 5
+## Comparando casos Covid-19 por comunas de la RM. 
+
+&lt;style type="text/css"&gt;
+.bg_karl50 {
+  position: relative;
+  z-index: 1;
+}
+
+.bg_karl50::before {    
+      content: "";
+      background-image: url("https://www.df.cl/noticias/site/artic/20210303/imag/foto_0000000520210303140734.gif");
+      background-size: cover;
+      position: absolute;
+      top: 0px;
+      right: 0px;
+      bottom: 0px;
+      left: 0px;
+      opacity: 1;
+      z-index: -1;
+}
+
+.h50 {
+  color: white;
+  text-shadow: 2px 2px 4px #000000;
+}
+
+&lt;/style&gt;
+
+---
+
+# Actividad 5
+
+.pull-left[
+Como profesional de las ciencias sociales, le solicitan que [**compare rápidamente la evolución de los casos semanales de contagio por Covid-19**]() en la comuna de [**La Florida**]() y la comuna de [**Las Condes**]().
+
+
+|Dias      | Las_Condes| La_Florida|
+|:---------|----------:|----------:|
+|Lunes     |         80|         75|
+|Martes    |         90|         68|
+|Miércoles |         50|         50|
+|Jueves    |         40|         90|
+|Viernes   |         35|         98|
+]
+
+.pull-right[
+
+1. Crear vector que contenga los [**contagios de la comuna de las Condes y La Florida**](). Almacenar en vector **`Las_Condes`** y **`La_Florida`**.
+2. Crear vector que contenga los [**días de la semana**](). 
+3. [**Asignar los días**]() de la semana al vector **`Las_Condes`** y vector **`La_Florida`**.
+4. Calcule el [**total de contagios semanales**]() por comuna.
+5. Determinar si los contagios en **`Las_Condes`** [**son mayores**]() a **`La_Florida`**.
+6. Determinar qué día de la semana se encuentra la [**mayor cantidad de contagios**](), según comuna.
+]
+
+---
+
+class: middle, center, bg_karl57, h57
+
+## Actividad 6
+## Comparando deuda bruta interna y externa del Gobierno Central. 
+
+&lt;style type="text/css"&gt;
+.bg_karl57 {
+  position: relative;
+  z-index: 1;
+}
+
+.bg_karl57::before {    
+      content: "";
+      background-image: url("https://amp.df.cl/mrf4u/statics/i/ps/www.df.cl/noticias/site/artic/20220121/imag/foto_0000001520220121090529.gif?width=1200&amp;enable=upscale");
+      background-size: cover;
+      position: absolute;
+      top: 0px;
+      right: 0px;
+      bottom: 0px;
+      left: 0px;
+      opacity: 1;
+      z-index: -1;
+}
+
+.h57 {
+  color: white;
+  text-shadow: 2px 2px 4px #000000;
+}
+
+&lt;/style&gt;
+
+---
+
+# Actividad 6
+
+.pull-left[
+Como profesional de la DIPRES, le solicitan que [**compare rápidamente el stock de deuda bruta del Gobierno Central**]() según [**deuda interna**]() y  [**deuda externa**]().
+
+
+| anios| deuda_interna| deuda_externa|
+|-----:|-------------:|-------------:|
+|  2016|       70417.1|       21208.1|
+|  2017|       58575.6|       15815.6|
+|  2018|       55703.2|       14544.3|
+|  2019|       56128.7|       12807.5|
+|  2020|       43284.6|       10080.8|
+]
+
+.pull-right[
+
+1. Crear vector que contenga cifras de [**deuda interna y externa**]().
+2. Crear vector numérico llamado año, que considere [**desde el año 2016 al 2020**]().
+3. [**Asignar los años**]() a la deuda interna y deuda externa.
+4. Calcule el [**total de deuda interna**]() por todos los años.
+5. Identificar años en los que [**deuda externa es mayor a 16000**]().
+6. Determinar si la deuda interna es [**mayor o igual**]() que la deuda externa. 
+7. Determinar en qué año se encuentra la [**mayor deuda interna y externa**]().
+8. Calcular [**tasa de crecimiento**]() de la deuda interna para el año 2020.
+
+
+]
+
+---
+
+# Datos faltantes
+
+¿Qué sucede cuando tiene NA’s o NaN en una base de datos?
+
+[**is.na()**]() &lt;- testea si en el vector figuran NA. 
+
+[**is.nan()**]() &lt;- testea si en el vector figuran NaN.
+
+## Ejemplo
+
+
+``` r
+w &lt;- c(1,2, NA, 3, 5, 7)
+is.na(w)
+```
+
+```
+## [1] FALSE FALSE  TRUE FALSE FALSE FALSE
+```
+
+``` r
+is.nan(w)
+```
+
+```
+## [1] FALSE FALSE FALSE FALSE FALSE FALSE
+```
+
+---
+#Factores
+
+Los utilizamos principalmente para [**representar variables de tipo categórica**](). Podemos ordenarlos o no.
+
+
+``` r
+consumo &lt;- factor(c("COMPRA", "RETRACTO", "RETRACTO", "RETRACTO", "COMPRA"))
+table(consumo)
+```
+
+```
+## consumo
+##   COMPRA RETRACTO 
+##        2        3
+```
+
+``` r
+levels(consumo)
+```
+
+```
+## [1] "COMPRA"   "RETRACTO"
+```
+
+``` r
+consumo_2 &lt;- factor(consumo, levels = c("RETRACTO", "COMPRA"))
+levels(consumo_2)
+```
+
+```
+## [1] "RETRACTO" "COMPRA"
+```
+---
+#Vectores lógicos
+
+
+``` r
+participantes &lt;- c("Rolando", "Miguel", "Diego","Tania", "Camila")
+n_caracteres &lt;- nchar(participantes) 
+n_caracteres &lt; 6
+```
+
+```
+## [1] FALSE FALSE  TRUE  TRUE FALSE
+```
+
+``` r
+longitud_logica &lt;- n_caracteres &gt;= 7
+longitud_logica
+```
+
+```
+## [1]  TRUE FALSE FALSE FALSE FALSE
+```
+
+``` r
+sustraccion &lt;- substr(participantes, start=4, stop=4) == "a" 
+sustraccion
+```
+
+```
+## [1]  TRUE FALSE FALSE FALSE FALSE
+```
+
+``` r
+participantes[longitud_logica]
+```
+
+```
+## [1] "Rolando"
+```
+
+---
+
+# Subsetting
+
+Si quisiéramos rescatar algún elemento de un vector, podemos utilizar la siguiente [**línea de comando****[]**]().
+
+
+``` r
+participantes &lt;- c("Nicolás", "Catalina", "Camila","Arturo")
+criterio &lt;- c("M","F","F","M")
+participantes[criterio=="M"]
+```
+
+```
+## [1] "Nicolás" "Arturo"
+```
+
+``` r
+which(participantes %in% c("Roberto", "Michelle", "Camila"))
+```
+
+```
+## [1] 3
+```
+
+``` r
+participantes[3]
+```
+
+```
+## [1] "Camila"
+```
+
+---
+
+class: middle, center, bg_karl44, h44
+
+## Actividad 7
+## Subsetting en una base de datos.
+
+&lt;style type="text/css"&gt;
+.bg_karl44 {
+  position: relative;
+  z-index: 1;
+}
+
+.bg_karl44::before {    
+      content: "";
+      background-image: url("https://cadem.cl/wp-content/uploads/2021/10/debate-boric-kast.jpg");
+      background-size: cover;
+      position: absolute;
+      top: 0px;
+      right: 0px;
+      bottom: 0px;
+      left: 0px;
+      opacity: 0.6;
+      z-index: -1;
+}
+
+.h44 {
+  color: white;
+  text-shadow: 2px 2px 4px #000000;
+}
+
+&lt;/style&gt;
+
+---
+
+# Actividad 7
+
+Observe las siguiente líneas de código
+
+
+``` r
+Conteo &lt;- data.frame(Candidato = c("Kast", "Boric"),
+                     Votos = c("64000", "78000"),
+                     Mesas = c("Mesa1", "Mesa1"))
+
+kableExtra::kable(Conteo)
+```
+
+
+
+|Candidato |Votos |Mesas |
+|:---------|:-----|:-----|
+|Kast      |64000 |Mesa1 |
+|Boric     |78000 |Mesa1 |
+
+1. Seleccionar solo la [**columna votos**]().
+2. Seleccionar la [**fila 1**]() y [**columna 1 y 2**]().
+3. Seleccionar [**columna 2**]() mediante [**operador $**]().
+4. Selccionar la [**fila 1**]() y [**columna 1 y 3**]().
+5. Seleccionar [**fila 2**](), además de la [**columna 3**]().
+
+---
+
+class: middle, center, bg_karl70, h70
+
+## Actividad 8 (evaluada)
+## Ingresos del Gobierno Central.
+
+&lt;style type="text/css"&gt;
+.bg_karl70 {
+  position: relative;
+  z-index: 1;
+}
+
+.bg_karl70::before {    
+      content: "";
+      background-image: url("https://www.df.cl/noticias/site/artic/20210712/imag/foto_0000000720210712192213.gif");
+      background-size: cover;
+      position: absolute;
+      top: 0px;
+      right: 0px;
+      bottom: 0px;
+      left: 0px;
+      opacity: 1;
+      z-index: -1;
+}
+
+.h70 {
+  color: white;
+  text-shadow: 2px 2px 4px #000000;
+}
+
+&lt;/style&gt;
+
+---
+
+# Actividad 8
+
+Observe las siguientes líneas de código:
+
+
+
+``` r
+ingresos_gob_central &lt;- 
+  data.frame(Concepto = c("Ingreso", "Ingreso tributario neto",
+                          "Cobre bruto", "Rentas de la propiedad",
+                          "Ingresos de operación"),
+             Junio = c(3733041, 2757722, 461533, 25646, 73921),
+             Julio = c(4140273, 3254655, 291577, 37084, 78197))
+
+
+kableExtra::kable(ingresos_gob_central)
+```
+
+
+
+|Concepto                |   Junio|   Julio|
+|:-----------------------|-------:|-------:|
+|Ingreso                 | 3733041| 4140273|
+|Ingreso tributario neto | 2757722| 3254655|
+|Cobre bruto             |  461533|  291577|
+|Rentas de la propiedad  |   25646|   37084|
+|Ingresos de operación   |   73921|   78197|
+
+---
+
+# Escribir las siguientes líneas de código.
+
+1. Seleccionar solo el mes de [**junio**]().
+2. Seleccionar las [**rentas de propiedad**]() en el mes de [**julio**]().
+3. Seleccionar [**columna 1**]() mediante [**operador $**]().
+4. Seleccionar [**ingresos tributario netos**]() en el mes de [**julio**]().
+5. Seleccionar las [**rentas de la propiedad**]() y el mes [**julio**]().
+
+
+
+
+|Concepto                |   Junio|   Julio|
+|:-----------------------|-------:|-------:|
+|Ingreso                 | 3733041| 4140273|
+|Ingreso tributario neto | 2757722| 3254655|
+|Cobre bruto             |  461533|  291577|
+|Rentas de la propiedad  |   25646|   37084|
+|Ingresos de operación   |   73921|   78197|
+---
+
+# Actividad 9 (para la casa)
+
+1) Usar [**“seq()”**]() para crear un vector de 10 números con espacio desde 0 a 12. Guardar en [**`vec_num`**]().
+
+2) Usar [**“:”**]() para crear un vector de valores enteros entre el 31 y 40. Guardar en [**`vec_int`**]().
+
+3) Usar [**“LETTERS”**]() ,[**“[ ]”**]() y [**“c()”**]() para crear un vector con 9 letras comenzando desde la “C” y que además contenga la [**“Z”**](). Guardar en [**`vec_cha`**]().
+
+4) Usar [**“letters”**]() y [**“[ ]”**]() para crear un vector de tipo factor con las primeras 10 letras minúsculas. Guardar en [**`vec_fac`**]().
+
+5) Combinar los vectores obtenidos en (3) y (4) usando “c()”. [**No convertir a factor**](). Guardar en [**`vec_let`**]().
+
+6) Combinar usando "c()" y "[ ]" los primero 4 elemento de "vec_num" con los ultimos 4 elementos de "vec_int". [**Redondear en 2 cifras**]().
+
+---
+# Dataframe
+
+Entenderemos por dataframe una matriz que permite distintas naturalezas de variables. Cada vector tiene el mismo número de elementos.
+
+Para crear un data frame usamos el comando [**`data.frame()`**]()
+
+#### Ejemplo:
+
+
+``` r
+x &lt;- c("Región de Valparaíso", "Región del Bío Bío", 
+       "Región Metropolitana", "Región del Maule", 
+       "Región de La Araucanía")
+
+y &lt;- c(120, 80, 90, 40, 25)
+habitantes &lt;- data.frame(x, y)
+head(habitantes, 4)
+```
+
+```
+##                      x   y
+## 1 Región de Valparaíso 120
+## 2   Región del Bío Bío  80
+## 3 Región Metropolitana  90
+## 4     Región del Maule  40
+```
+---
+# Matrices
+
+Las matrices son [**arreglos rectangulares de filas y columnas**]() con información numérica, alfanumérica o lógica. Para construir una matriz se usa la función [**matrix()**](). 
+
+
+``` r
+matriz &lt;- matrix(letters[1:8], nrow=2, ncol=4)
+matriz
+```
+
+```
+##      [,1] [,2] [,3] [,4]
+## [1,] "a"  "c"  "e"  "g" 
+## [2,] "b"  "d"  "f"  "h"
+```
+
+``` r
+matriz_2 &lt;- matrix(letters[1:8], nrow=2, ncol=4, byrow = TRUE)
+matriz_2
+```
+
+```
+##      [,1] [,2] [,3] [,4]
+## [1,] "a"  "b"  "c"  "d" 
+## [2,] "e"  "f"  "g"  "h"
+```
+---
+### Empalmar vectores por filas
+
+
+``` r
+r_matrix &lt;- rbind(c(2,4,6),c(-1,0,-3))
+r_matrix
+```
+
+```
+##      [,1] [,2] [,3]
+## [1,]    2    4    6
+## [2,]   -1    0   -3
+```
+
+### Empalmar vectores por columnas
+
+
+``` r
+c_matrix &lt;- cbind(c(1, 2,5,3), c(3, 4), c(5, 6))
+c_matrix
+```
+
+```
+##      [,1] [,2] [,3]
+## [1,]    1    3    5
+## [2,]    2    4    6
+## [3,]    5    3    5
+## [4,]    3    4    6
+```
+
+---
+### Extraer fila 
+
+
+``` r
+a_matrix &lt;- matrix(data = letters[1:8], nrow = 2, ncol = 4)
+a_matrix[2,]
+```
+
+```
+## [1] "b" "d" "f" "h"
+```
+
+### Extraer columna
+
+
+``` r
+a_matrix &lt;-matrix(data = letters[1:8], nrow = 2, ncol = 4)
+a_matrix[,3]
+```
+
+```
+## [1] "e" "f"
+```
+
+### Extraer fila y columna
+
+
+``` r
+a_matrix &lt;-matrix(data = letters[1:8], nrow = 2, ncol = 4)
+a_matrix[2,4]
+```
+
+```
+## [1] "h"
+```
+
+---
+# Actividad 10 (para la casa)
+
+1) Crear una [**matriz con 10 filas y 4 columnas**]() llenas de NA usando "matrix()".
+
+
+``` r
+mat.0 &lt;-
+```
+
+2) Asignar [**vec_num**]() a la primera columna de [**`mat_1`**]()
+
+
+``` r
+mat_1 &lt;- mat.0 # no editar
+```
+
+3) Asignar [**vec_int**]() a la ultima columna de [**`mat_2`**]()
+
+
+``` r
+mat_2 &lt;- mat_1 # no editar
+```
+
+4) Asignar [**vec_cha**]() y [**vec_fac**]() a las restantes columnas de [**`mat_2`**]() para obtener [**`mat_3`**]().
+
+
+``` r
+mat_3 &lt;- mat_2 # no editar.
+```
+
+5) Selecionar la sexta fila de la matriz y guardar en [**`fila_6`**]() como vector.
+
+---
+# Actividad 10 (para la casa)
+
+6) Extraer el elemento asignado en la [**fila 5 y columna 3**](). Buscar la posición de la letra "G".
+
+7) Usando [**`cbind()`**]() combinar [**vec_num**](), [**vec_int**](), [**vec_cha**](), y [**vec_fac**]() en [**`mat_4**`]().
+
+8) Reordenar las columnas de [**`mat_4`**]() para que sea igual a [**`mat_3`**]().
+
+9) [**Trasponer la matriz mat_4**]() y extraer solo las primeras 4 columnas. Almacenar en vector [**`mat_ord`**]().
+
+10) Usar [**rbind()**]() y añadir [**`mat_4`**]() y [**`mat_3`**]().
+
+11)  Asignar filas y columnas a la matriz mat_final con comando [**paste()**]() y [**rep()**]().
+
+---
+
+# Listas
+
+Una lista es un objeto que [**puede almacenar muchos tipos de datos**]()
+
+
+``` r
+(mi.lista &lt;- list("letras" = letters[1:4], "matriz" = matrix(8:11, nrow = 2),"resultados" = lm(dist ~ speed, data = cars)))
+```
+
+```
+## $letras
+## [1] "a" "b" "c" "d"
+## 
+## $matriz
+##      [,1] [,2]
+## [1,]    8   10
+## [2,]    9   11
+## 
+## $resultados
+## 
+## Call:
+## lm(formula = dist ~ speed, data = cars)
+## 
+## Coefficients:
+## (Intercept)        speed  
+##     -17.579        3.932
+```
+
+---
+# Acceder a una lista
+
+¿Cómo acceder a cada [**conjunto de datos**]() en una lista?
+
+
+``` r
+mi.lista &lt;- list("letras" = letters[1:4], "matriz" = matrix(8:11, nrow = 2),"resultados" = lm(dist ~ speed, data = cars))
+```
+
+### Distintos mecanismos 
+
+
+``` r
+mi.lista[["letras"]]
+```
+
+```
+## [1] "a" "b" "c" "d"
+```
+
+``` r
+mi.lista$letras
+```
+
+```
+## [1] "a" "b" "c" "d"
+```
+
+``` r
+mi.lista[[1]]
+```
+
+```
+## [1] "a" "b" "c" "d"
+```
+
+
+
+    </textarea>
+<style data-target="print-only">@media screen {.remark-slide-container{display:block;}.remark-slide-scaler{box-shadow:none;}}</style>
+<script src="https://remarkjs.com/downloads/remark-latest.min.js"></script>
+<script>var slideshow = remark.create();
+if (window.HTMLWidgets) slideshow.on('afterShowSlide', function (slide) {
+  window.dispatchEvent(new Event('resize'));
+});
+(function(d) {
+  var s = d.createElement("style"), r = d.querySelector(".remark-slide-scaler");
+  if (!r) return;
+  s.type = "text/css"; s.innerHTML = "@page {size: " + r.style.width + " " + r.style.height +"; }";
+  d.head.appendChild(s);
+})(document);
+
+(function(d) {
+  var el = d.getElementsByClassName("remark-slides-area");
+  if (!el) return;
+  var slide, slides = slideshow.getSlides(), els = el[0].children;
+  for (var i = 1; i < slides.length; i++) {
+    slide = slides[i];
+    if (slide.properties.continued === "true" || slide.properties.count === "false") {
+      els[i - 1].className += ' has-continuation';
+    }
+  }
+  var s = d.createElement("style");
+  s.type = "text/css"; s.innerHTML = "@media print { .has-continuation { display: none; } }";
+  d.head.appendChild(s);
+})(document);
+// delete the temporary CSS (for displaying all slides initially) when the user
+// starts to view slides
+(function() {
+  var deleted = false;
+  slideshow.on('beforeShowSlide', function(slide) {
+    if (deleted) return;
+    var sheets = document.styleSheets, node;
+    for (var i = 0; i < sheets.length; i++) {
+      node = sheets[i].ownerNode;
+      if (node.dataset["target"] !== "print-only") continue;
+      node.parentNode.removeChild(node);
+    }
+    deleted = true;
+  });
+})();
+// add `data-at-shortcutkeys` attribute to <body> to resolve conflicts with JAWS
+// screen reader (see PR #262)
+(function(d) {
+  let res = {};
+  d.querySelectorAll('.remark-help-content table tr').forEach(tr => {
+    const t = tr.querySelector('td:nth-child(2)').innerText;
+    tr.querySelectorAll('td:first-child .key').forEach(key => {
+      const k = key.innerText;
+      if (/^[a-z]$/.test(k)) res[k] = t;  // must be a single letter (key)
+    });
+  });
+  d.body.setAttribute('data-at-shortcutkeys', JSON.stringify(res));
+})(document);
+(function() {
+  "use strict"
+  // Replace <script> tags in slides area to make them executable
+  var scripts = document.querySelectorAll(
+    '.remark-slides-area .remark-slide-container script'
+  );
+  if (!scripts.length) return;
+  for (var i = 0; i < scripts.length; i++) {
+    var s = document.createElement('script');
+    var code = document.createTextNode(scripts[i].textContent);
+    s.appendChild(code);
+    var scriptAttrs = scripts[i].attributes;
+    for (var j = 0; j < scriptAttrs.length; j++) {
+      s.setAttribute(scriptAttrs[j].name, scriptAttrs[j].value);
+    }
+    scripts[i].parentElement.replaceChild(s, scripts[i]);
+  }
+})();
+(function() {
+  var links = document.getElementsByTagName('a');
+  for (var i = 0; i < links.length; i++) {
+    if (/^(https?:)?\/\//.test(links[i].getAttribute('href'))) {
+      links[i].target = '_blank';
+    }
+  }
+})();</script>
+
+<script>
+slideshow._releaseMath = function(el) {
+  var i, text, code, codes = el.getElementsByTagName('code');
+  for (i = 0; i < codes.length;) {
+    code = codes[i];
+    if (code.parentNode.tagName !== 'PRE' && code.childElementCount === 0) {
+      text = code.textContent;
+      if (/^\\\((.|\s)+\\\)$/.test(text) || /^\\\[(.|\s)+\\\]$/.test(text) ||
+          /^\$\$(.|\s)+\$\$$/.test(text) ||
+          /^\\begin\{([^}]+)\}(.|\s)+\\end\{[^}]+\}$/.test(text)) {
+        code.outerHTML = code.innerHTML;  // remove <code></code>
+        continue;
+      }
+    }
+    i++;
+  }
+};
+slideshow._releaseMath(document);
+</script>
+<!-- dynamically load mathjax for compatibility with self-contained -->
+<script>
+(function () {
+  var script = document.createElement('script');
+  script.type = 'text/javascript';
+  script.src  = 'https://mathjax.rstudio.com/latest/MathJax.js?config=TeX-MML-AM_CHTML';
+  if (location.protocol !== 'file:' && /^https?:/.test(script.src))
+    script.src  = script.src.replace(/^https?:/, '');
+  document.getElementsByTagName('head')[0].appendChild(script);
+})();
+</script>
+  </body>
+</html>
